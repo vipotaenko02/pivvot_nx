@@ -1,0 +1,21 @@
+build/
+*.nsp
+*.nro
+*.elf
+*.build
+launcher/build/
+launcher/romfs/
+launcher/*.nacp
+launcher/*.elf
+portlibs32/
+debug/
+debug.log
+*.log
+stack_stray.bin
+config.ini
+.DS_Store
+
+# the android32 runtime: a symlink while developing (a submodule in the export)
+/runtime
+# development link in a worktree
+/portlibs32
